@@ -1,0 +1,121 @@
+.gd-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+.gd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background: rgba(11, 15, 25, 0.6);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.topic {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.badge {
+  background: var(--danger);
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  animation: pulse 2s infinite;
+}
+
+.topic h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.gd-timer {
+  font-size: 1.25rem !important;
+}
+
+.participants-bar {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.participant .avatar {
+  border-width: 2px;
+  border-style: solid;
+  width: 24px;
+  height: 24px;
+  font-size: 0.65rem;
+}
+
+.active-user {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.gd-chat-window {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: var(--bg-primary);
+}
+
+.gd-msg {
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-md);
+  max-width: 90%;
+  line-height: 1.6;
+}
+
+.gd-msg.system {
+  align-self: center;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  font-style: italic;
+  max-width: 100%;
+  text-align: center;
+  border: 1px dashed var(--border-color);
+}
+
+.gd-msg.ai, .gd-msg.user {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.msg-sender {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.gd-input {
+  display: flex;
+  padding: 1.5rem;
+  gap: 1rem;
+  background: rgba(11, 15, 25, 0.6);
+  border-top: 1px solid var(--border-color);
+}
